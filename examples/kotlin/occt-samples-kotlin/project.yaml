@@ -1,0 +1,27 @@
+name: "OCCT Kotlin Samples"
+slug: "occt-samples-kotlin"
+type: example
+category: kotlin
+tagline: "Android sample application demonstrating OCCT usage from Kotlin via the OCC Java Wrapper."
+description: |
+  An Android app showing how to consume Open CASCADE Technology from Kotlin.
+  Built against Android SDK API 21+, NDK r16+, and Android Studio 4.0+, using
+  the OCC Java Wrapper. Reference layout for embedding OCCT in mobile / Android
+  applications.
+software-type: open-source
+license: "LGPL-2.1-only"
+homepage: "https://github.com/Open-Cascade-SAS/OCCT-samples-kotlin"
+repository: "https://github.com/Open-Cascade-SAS/OCCT-samples-kotlin"
+industries:
+  - General
+scopes:
+  - Authoring
+  - Visualization
+languages:
+  - Kotlin
+  - Java
+platforms:
+  - Android
+status: active
+source: occt-team
+added: 2026-05-03

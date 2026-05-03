@@ -1,0 +1,104 @@
+# Canonical taxonomy used across all project.yaml entries.
+# Extend in the same PR that adds a project requiring a new value.
+
+software-types:
+  - open-source
+
+# SPDX identifiers preferred. Common ones used by OCCT-ecosystem projects.
+licenses-common:
+  - LGPL-2.1-only
+  - LGPL-3.0-only
+  - GPL-2.0-only
+  - GPL-3.0-only
+  - MIT
+  - Apache-2.0
+  - BSD-2-Clause
+  - BSD-3-Clause
+  - MPL-2.0
+
+# Industrial sectors. Mirrors the dev.opencascade.org filter list.
+industries:
+  - AEC
+  - Additive Manufacturing
+  - Aeronautics
+  - Aerospace
+  - Aircraft
+  - Architecture
+  - Automotive
+  - BIM
+  - Construction
+  - Consumer Goods
+  - Defense
+  - Education
+  - Electronics
+  - Energy
+  - Engineering
+  - General
+  - Geosciences
+  - Healthcare
+  - Heavy Industry
+  - Manufacturing
+  - Marine
+  - Medical
+  - Nuclear
+  - Oil & Gas
+  - Research
+  - Robotics
+  - Shipbuilding
+  - Simulation
+  - Software Development
+  - Surveying
+
+# Scope of application. Mirrors the dev.opencascade.org filter list.
+scopes:
+  - 3D Printing
+  - 3D modeling
+  - 3D viewer
+  - Analysis
+  - Authoring
+  - BIM
+  - CAD
+  - CAE
+  - CAM
+  - CSG
+  - Conversion
+  - Data Exchange
+  - Debugging
+  - EDA
+  - FEA
+  - Geometry Processing
+  - Inspection
+  - Mesh Generation
+  - OCAF inspection
+  - Parametric Modeling
+  - Photo-realistic Rendering
+  - Pre-processing
+  - Post-processing
+  - Reverse Engineering
+  - STEP
+  - Scripting
+  - Simulation
+  - Visualization
+  - Web Viewer
+  - Wrapper
+
+platforms:
+  - Windows
+  - Linux
+  - macOS
+  - Web
+  - Node
+  - iOS
+  - Android
+
+statuses:
+  - active
+  - inactive
+  - archived
+
+# Provenance of a registry entry. See CONTRIBUTING.md -> Provenance for guidance.
+# Every entry MUST carry one of these three values - there is no path for
+# unsolicited third-party listings.
+sources:
+  - occt-team                 # Authored / maintained by OCCT or Open Cascade SAS
+  - maintainer-confirmed      # Project maintainer (or someone with their permission) has registered the entry through the Project Registration flow on this repository, or had previously opted in via the dev.opencascade.org listing form.

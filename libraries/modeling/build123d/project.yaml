@@ -1,0 +1,35 @@
+name: "Build123d"
+slug: "build123d"
+type: library
+category: modeling
+tagline: "Python-based parametric BREP modeling framework for 2D and 3D CAD."
+description: |
+  Build123d is a Python-based, parametric, boundary representation (BREP)
+  modeling framework for 2D and 3D CAD, built on Open CASCADE Technology.
+  Uses stateful Python context managers (instead of fluent method-chaining)
+  to expose more of Python's natural syntax. Targets 3D printing, CNC
+  machining, laser cutting, and other manufacturing pipelines; exports to
+  FreeCAD and SolidWorks.
+software-type: open-source
+license: "Apache-2.0"
+homepage: "https://build123d.readthedocs.io/"
+repository: "https://github.com/gumyr/build123d"
+documentation: "https://build123d.readthedocs.io/en/latest/index.html"
+industries:
+  - General
+  - Manufacturing
+  - Additive Manufacturing
+scopes:
+  - CAD
+  - 3D modeling
+  - Parametric Modeling
+  - Scripting
+languages:
+  - Python
+platforms:
+  - Windows
+  - Linux
+  - macOS
+status: active
+source: maintainer-confirmed
+added: 2026-05-03

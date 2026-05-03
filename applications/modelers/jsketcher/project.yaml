@@ -1,0 +1,25 @@
+name: "JSketcher"
+slug: "jsketcher"
+type: application
+category: modelers
+tagline: "Open-source web-based parametric 2D/3D mechanical design tool."
+description: |
+  JSketcher is a general-purpose mechanical design tool developed by Autodrop3d. Runs in the browser and supports parametric 2D sketching plus a 3D modeler powered by OCCT through OpenCascade.js.
+software-type: open-source
+license: "MIT"
+homepage: "https://github.com/xibyte/jsketcher"
+repository: "https://github.com/xibyte/jsketcher"
+industries:
+  - General
+scopes:
+  - CAD
+  - 3D modeling
+  - Parametric Modeling
+languages:
+  - JavaScript
+  - TypeScript
+platforms:
+  - Web
+status: active
+source: maintainer-confirmed
+added: 2026-05-03

@@ -1,0 +1,25 @@
+name: "CADRays"
+slug: "cadrays"
+type: application
+category: viewers
+tagline: "Interactive GPU-accelerated photo-realistic 3D model viewer."
+description: |
+  CADRays is a free, open-source interactive viewer that renders OCCT-supported CAD models with GPU-accelerated path tracing. Built on Open CASCADE Technology, it produces physically-based renders for design review and presentation.
+software-type: open-source
+license: "MIT"
+homepage: "https://github.com/Open-Cascade-SAS/CADRays"
+repository: "https://github.com/Open-Cascade-SAS/CADRays"
+industries:
+  - General
+scopes:
+  - 3D viewer
+  - Photo-realistic Rendering
+  - Visualization
+languages:
+  - C++
+platforms:
+  - Windows
+  - Linux
+status: active
+source: occt-team
+added: 2026-05-03

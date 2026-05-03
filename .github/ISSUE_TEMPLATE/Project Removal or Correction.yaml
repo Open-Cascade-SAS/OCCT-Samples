@@ -1,0 +1,53 @@
+name: "Project Removal or Correction"
+description: "Request removal or correction of an existing registry entry"
+labels: ["correction", "new"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form to:
+        - **remove** an existing entry from the registry, or
+        - **correct** a fact (license, URL, description, ...).
+
+        **No CLA signature required.** A maintainer will land your change
+        as a PR on your behalf.
+
+        For brand-new entries, use the
+        [Project Registration](../../issues/new?template=Project%20Registration.yaml)
+        form instead.
+  - type: input
+    id: entry-path
+    attributes:
+      label: Entry path
+      description: "Folder path of the entry, e.g. `wrappers/python/pyocct`."
+      placeholder: "wrappers/python/pyocct"
+    validations:
+      required: true
+  - type: dropdown
+    id: request-kind
+    attributes:
+      label: Request kind
+      options:
+        - Remove the entry
+        - Correct a fact (license, URL, description, ...)
+        - Other (explain below)
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: |
+        For removal - short reason is enough.
+        For correction - what's wrong and what should it say (cite a
+        source if helpful).
+      placeholder: |
+        Example: "License is Apache-2.0, not LGPL-2.1-only - see
+        https://github.com/<owner>/<repo>/blob/main/LICENSE"
+    validations:
+      required: true
+  - type: textarea
+    id: maintainer-evidence
+    attributes:
+      label: Affiliation / evidence (optional but recommended for removal & source upgrades)
+      description: "How are you affiliated with the project? A link to your GitHub account on the project's MAINTAINERS file, an email signature on the project's domain, or similar is plenty."

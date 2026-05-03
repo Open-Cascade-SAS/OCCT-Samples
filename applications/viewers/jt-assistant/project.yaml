@@ -1,0 +1,25 @@
+name: "JT Assistant"
+slug: "jt-assistant"
+type: application
+category: viewers
+tagline: "Open-source viewer and converter for JT (ISO 14306) files."
+description: |
+  JT Assistant is a standalone application for viewing and converting JT format files using OCCT and the OCCT JT Import-Export technology. Useful for inspection, downstream conversion, and as a reference implementation for JT pipelines.
+software-type: open-source
+license: "GPL-2.0-only"
+homepage: "https://github.com/Open-Cascade-SAS/JT-Assistant"
+repository: "https://github.com/Open-Cascade-SAS/JT-Assistant"
+industries:
+  - General
+scopes:
+  - 3D viewer
+  - Conversion
+  - Visualization
+languages:
+  - C++
+platforms:
+  - Windows
+  - Linux
+status: active
+source: occt-team
+added: 2026-05-03

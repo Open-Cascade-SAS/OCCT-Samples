@@ -1,0 +1,37 @@
+name: "pythonOCC"
+slug: "pythonocc"
+type: wrapper
+category: python
+tagline: "Long-running open-source Python wrapper for the Open CASCADE Technology C++ kernel."
+description: |
+  pythonOCC has provided Python bindings to OCCT since 2008. It lets Python
+  developers access the full OCCT geometry, modeling, and visualization
+  surface without writing C++, and integrates naturally with the Python data
+  ecosystem (NumPy, SciPy, Jupyter). Used by architects, engineers, and
+  researchers in 3D modeling, CAD, BIM, and aerospace workflows. Examples
+  ship in the companion `pythonocc-demos` repository.
+software-type: open-source
+license: "LGPL-3.0-only"
+homepage: "https://dev.opencascade.org/project/pythonocc"
+repository: "https://github.com/tpaviot/pythonocc-core"
+documentation: "https://github.com/tpaviot/pythonocc-demos"
+industries:
+  - General
+  - AEC
+  - Aerospace
+  - Engineering
+scopes:
+  - Wrapper
+  - CAD
+  - 3D modeling
+  - Scripting
+languages:
+  - Python
+  - C++
+platforms:
+  - Windows
+  - Linux
+  - macOS
+status: active
+source: maintainer-confirmed
+added: 2026-05-03

@@ -1,0 +1,18 @@
+title: "OCCT Samples & Projects Registry"
+description: "Curated registry of open-source projects built on Open CASCADE Technology."
+theme: jekyll-theme-minimal
+show_downloads: false
+plugins:
+  - jekyll-seo-tag
+exclude:
+  - "*.yaml"
+  - "_taxonomy.yaml"
+  - LICENSE
+  - .github
+  - scripts
+  - README.md
+  - CONTRIBUTING.md
+  - SCHEMA.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor

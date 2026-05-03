@@ -1,0 +1,28 @@
+name: "OpenCascade.js"
+slug: "opencascade-js"
+type: wrapper
+category: javascript
+tagline: "JavaScript / WebAssembly bindings to Open CASCADE Technology for browser and Node.js."
+description: |
+  OpenCascade.js compiles OCCT to WebAssembly and exposes the full kernel through TypeScript-friendly JavaScript bindings. Enables browser-side CAD modeling, viewers, and pipelines without a backend. Foundation for many web-based OCCT projects.
+software-type: open-source
+license: "LGPL-2.1-only"
+homepage: "https://ocjs.org/"
+repository: "https://github.com/donalffons/opencascade.js"
+documentation: "https://ocjs.org/"
+industries:
+  - General
+scopes:
+  - Wrapper
+  - Web Viewer
+  - CAD
+languages:
+  - JavaScript
+  - TypeScript
+  - C++
+platforms:
+  - Web
+  - Node
+status: active
+source: maintainer-confirmed
+added: 2026-05-03

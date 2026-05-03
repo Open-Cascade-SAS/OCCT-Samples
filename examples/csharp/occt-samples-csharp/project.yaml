@@ -1,0 +1,23 @@
+name: "OCCT C# Samples"
+slug: "occt-samples-csharp"
+type: example
+category: csharp
+tagline: "Windows CLI/GUI sample application demonstrating OCCT usage from C#."
+description: |
+  A standalone sample application showing how to consume Open CASCADE Technology from C# on Windows. Includes CLI demos and small UI examples exercising modeling, visualization, and data-exchange APIs through the OCCT C# binding. Distributed in its own repository for independent versioning.
+software-type: open-source
+license: "LGPL-2.1-only"
+homepage: "https://github.com/Open-Cascade-SAS/OCCT-samples-csharp"
+repository: "https://github.com/Open-Cascade-SAS/OCCT-samples-csharp"
+industries:
+  - General
+scopes:
+  - Authoring
+  - Visualization
+languages:
+  - C#
+platforms:
+  - Windows
+status: active
+source: occt-team
+added: 2026-05-03

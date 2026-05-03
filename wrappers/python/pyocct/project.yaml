@@ -1,0 +1,35 @@
+name: "pyOCCT"
+slug: "pyocct"
+type: wrapper
+category: python
+tagline: "Modern open-source Python bindings to the OCCT geometry kernel via pybind11."
+description: |
+  pyOCCT exposes the OCCT C++ kernel to Python through pybind11. Started in
+  2017 to track newer OCCT releases and to give consumers a leaner binding
+  layer suitable for CAD/CAE/CAM application development. Used by AFEM,
+  pySMESH, DeclaraCAD, and similar projects targeting aerospace, mechanical
+  engineering, architecture, and industrial design.
+software-type: open-source
+license: "LGPL-2.1-only"
+homepage: "https://dev.opencascade.org/project/pyocct"
+repository: "https://github.com/trelau/pyOCCT"
+documentation: "https://github.com/trelau/pyOCCT/tree/master/examples"
+industries:
+  - General
+  - Aerospace
+  - Engineering
+scopes:
+  - Wrapper
+  - CAD
+  - 3D modeling
+  - Scripting
+languages:
+  - Python
+  - C++
+platforms:
+  - Windows
+  - Linux
+  - macOS
+status: active
+source: maintainer-confirmed
+added: 2026-05-03

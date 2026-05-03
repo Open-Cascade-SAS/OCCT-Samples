@@ -1,0 +1,173 @@
+name: "Project Registration"
+description: "Register an OCCT-based open-source project for inclusion in the registry"
+labels: ["registration", "new"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form to propose your project for inclusion in the
+        registry.
+
+        **No CLA signature required.** Direct PRs are also welcome with
+        no signature - see [`CONTRIBUTING.md`](../../tree/main/CONTRIBUTING.md).
+
+        **Scope:** community submissions are accepted only for
+        **open-source** OCCT-based projects. Non-open-source third-party
+        products are out of scope. (Commercial entries are limited to
+        OCCT-team / Open Cascade SAS components, added directly by the
+        OCCT team.)
+
+        **Maintainer consent.** Submissions through this form are recorded
+        as `source: maintainer-confirmed`, because the affiliation
+        confirmation below requires you to be the maintainer or have
+        permission. The registry does **not** accept unsolicited
+        third-party listings.
+
+        Please fill every required field - maintainers cannot guess
+        license, homepage, or contact details. See
+        [SCHEMA.md](../../tree/main/SCHEMA.md) for the underlying
+        `project.yaml` schema this form maps to.
+
+        **Want to remove or correct an existing entry instead?** Use the
+        [Project Removal / Correction](../../issues/new?template=Project%20Removal%20or%20Correction.yaml)
+        form - it's much shorter.
+
+        When converting this issue into a registry entry, maintainers will
+        auto-fill `slug` (from project name + category), `status: active`,
+        and `added` (today's date). You don't need to provide these.
+  - type: input
+    id: name
+    attributes:
+      label: Project name
+      description: "Display name as it appears on the project's own site."
+      placeholder: "OCC C# Wrapper"
+    validations:
+      required: true
+  - type: dropdown
+    id: type
+    attributes:
+      label: Type
+      description: "Top-level category the project belongs to (application, library, wrapper, or example)."
+      options:
+        - application
+        - library
+        - wrapper
+        - example
+    validations:
+      required: true
+  - type: input
+    id: category
+    attributes:
+      label: Category
+      description: "Proposed subfolder name under the bucket (kebab-case). Examples: viewers, modelers, inspectors, csharp, python, bim."
+      placeholder: "csharp"
+    validations:
+      required: true
+  - type: input
+    id: tagline
+    attributes:
+      label: Tagline
+      description: "One-line summary, max 120 characters."
+      placeholder: "Wraps Open CASCADE Technology C++ classes for use from C#."
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: "2-4 paragraphs covering what the project does, who it is for, and how it relates to OCCT."
+    validations:
+      required: true
+  - type: dropdown
+    id: software-type
+    attributes:
+      label: Software type
+      description: "Community submissions must be open-source. Commercial / free-of-charge entries are added only by the OCCT team."
+      options:
+        - open-source
+    validations:
+      required: true
+  - type: input
+    id: license
+    attributes:
+      label: License
+      description: "SPDX identifier preferred (e.g. LGPL-2.1-only, MIT, Apache-2.0)."
+      placeholder: "LGPL-2.1-only"
+    validations:
+      required: true
+  - type: input
+    id: homepage
+    attributes:
+      label: Homepage URL
+      placeholder: "https://example.com/my-project"
+    validations:
+      required: true
+  - type: input
+    id: repository
+    attributes:
+      label: Repository URL
+      description: "Optional - externals may not be on a public host."
+      placeholder: "https://github.com/org/project"
+  - type: input
+    id: documentation
+    attributes:
+      label: Documentation URL
+      description: "Optional."
+  - type: textarea
+    id: industries
+    attributes:
+      label: Industries
+      description: "Comma-separated. Use values from _taxonomy.yaml. Examples: AEC, Aerospace, BIM, Manufacturing, Medical, General."
+      placeholder: "General, Software Development"
+    validations:
+      required: true
+  - type: textarea
+    id: scopes
+    attributes:
+      label: Scopes
+      description: "Comma-separated. Use values from _taxonomy.yaml. Examples: 3D viewer, CAD, Conversion, Mesh Generation, Wrapper."
+      placeholder: "Wrapper, Authoring"
+    validations:
+      required: true
+  - type: input
+    id: languages
+    attributes:
+      label: Languages
+      description: "Comma-separated programming languages."
+      placeholder: "C#, C++"
+    validations:
+      required: true
+  - type: checkboxes
+    id: platforms
+    attributes:
+      label: Platforms
+      description: "Select all platforms the project ships on."
+      options:
+        - label: Windows
+        - label: Linux
+        - label: macOS
+        - label: Web
+        - label: iOS
+        - label: Android
+    validations:
+      required: true
+  - type: input
+    id: logo
+    attributes:
+      label: Logo or screenshot URL
+      description: "Optional. Direct link to an image; maintainers may pull it into the registry folder."
+  - type: checkboxes
+    id: affiliation
+    attributes:
+      label: Affiliation confirmation
+      description: "Required."
+      options:
+        - label: "I am the project maintainer, OR I have permission to register this project on the maintainer's behalf."
+          required: true
+        - label: "I confirm the information above is accurate to the best of my knowledge."
+          required: true
+  - type: textarea
+    id: additional_context
+    attributes:
+      label: Additional context
+      description: "Anything else maintainers should know (community size, notable users, integration sample availability, ...)."

@@ -1,0 +1,26 @@
+name: "Cascade Studio"
+slug: "cascade-studio"
+type: application
+category: modelers
+tagline: "Open-source live-scripted CAD kernel and IDE running entirely in the browser."
+description: |
+  Cascade Studio is a fully in-browser CAD environment built on OpenCascade.js. Users script geometry in JavaScript and see results live in a 3D view. Useful for rapid prototyping, generative design, and teaching CAD without local install.
+software-type: open-source
+license: "MIT"
+homepage: "https://zalo.github.io/CascadeStudio/"
+repository: "https://github.com/zalo/CascadeStudio"
+industries:
+  - General
+scopes:
+  - CAD
+  - 3D modeling
+  - Scripting
+  - Web Viewer
+languages:
+  - JavaScript
+  - C++
+platforms:
+  - Web
+status: active
+source: maintainer-confirmed
+added: 2026-05-03
