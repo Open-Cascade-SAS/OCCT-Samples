@@ -1,0 +1,21 @@
+name: "DatumGuard"
+slug: datumguard
+type: application
+category: inspectors
+tagline: "Reopen a generated STEP file and compare measured dimensions with the original design requirements."
+description: |
+  DatumGuard uses CadQuery and OCCT to generate and reimport STEP models
+  for supported part families. It checks dimensions such as hole positions
+  and reports individual mismatches before releasing the generated files.
+software-type: open-source
+license: MIT
+homepage: "https://github.com/tjwnsdhfz/datumguard#readme"
+repository: "https://github.com/tjwnsdhfz/datumguard"
+documentation: "https://github.com/tjwnsdhfz/datumguard/blob/main/examples/README.md"
+industries: [Engineering, Manufacturing]
+scopes: [CAD, Inspection, STEP]
+languages: [Python]
+platforms: [Windows, Linux]
+status: active
+source: maintainer-confirmed
+added: 2026-12-19
